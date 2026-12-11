@@ -1,0 +1,18 @@
+# Core API
+fastapi
+uvicorn[standard]
+python-multipart
+
+# YOLO detection
+ultralytics
+
+# Risk ML model
+joblib
+pandas
+scikit-learn==1.7.1
+numpy
+
+# GIS / PostGIS (optional at runtime; GIS degrades gracefully)
+psycopg2-binary
+
+# Authentication uses Python standard library: sqlite3 + PBKDF2-HMAC-SHA256 + signed HttpOnly sessions.
